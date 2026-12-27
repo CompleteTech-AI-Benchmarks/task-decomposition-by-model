@@ -1,0 +1,4 @@
+trial,model,status,input_tokens,cache_read_tokens,output_tokens,estimate_usd
+google,gemini-4-carbon,Completed step,19280,0,179,0.0807
+google,gemini-4-carbon,Canceled step,2356,17300,20311,0.419104
+mixed,gpt-6.1-terra,Discarded review,3,17080,2506,0.013387
