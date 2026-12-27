@@ -1,0 +1,59 @@
+{
+ "outputs": {
+  "banner.png": {
+   "bytes": 171713,
+   "chips": [
+    {
+     "box": [
+      520,
+      248.1,
+      158.1,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "168 workflows"
+    },
+    {
+     "box": [
+      690.1,
+      248.1,
+      117.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "11 models"
+    },
+    {
+     "box": [
+      819.8,
+      248.1,
+      188.6,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "24 held-out tests"
+    }
+   ],
+   "fingerprint": "82a8568cf14409378182f11089bf002189a18d46a3c5cecddca3e523bacac652",
+   "icon_source": "repo",
+   "px": [
+    2560,
+    720
+   ],
+   "repository_id": 1513452523,
+   "scale": 2,
+   "sha256": "ce83903446b9b841dec0db333d85a0c05dcfd1f31b78c238d78689857e9d2ad3",
+   "staged_description": {
+    "live_description_sha256": "a9ba49db875d5b0b55258253d9d38dd069ecff29b8ff137a546ed9bdccdea7c3",
+    "sha256": "680fe7826ec947cbf86d951070793d2a4554f431de81a3cc3f39e3e8842fcfc9",
+    "text": "Compare the cost and test scores of 168 AI coding workflows across 11 Anthropic, OpenAI and Google models on one programming task."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}
