@@ -1,0 +1,8 @@
+for: CompleteTech-AI-Benchmarks/task-decomposition-by-model
+subtitle: Costs and test scores for 168 AI coding workflows
+chips:
+  key:
+  - 168 workflows
+  attrs:
+  - 11 models
+  - CSV data
