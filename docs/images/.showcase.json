@@ -1,43 +1,107 @@
 {
+ "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "evidence": {
+  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "inputs": {
+   "description": "Read costs and test scores for 168 AI coding workflows across 11 Anthropic, OpenAI and Google models.",
+   "icon_sha256": "4c4dfffb6dc71ff72c5cf9a461687eef7402d57be27fe8c8cc88b4b9302756d4",
+   "language": null,
+   "license": null,
+   "override_sha256": "0a7daac50c2ec3ba6ad72a57eb7b011852b73d8e28e8f8777322af25d9759c9c",
+   "owner": "CompleteTech-AI-Benchmarks",
+   "repo": "task-decomposition-by-model",
+   "topics": [
+    "benchmarks",
+    "completetech",
+    "workspace"
+   ],
+   "type": "workspace",
+   "visibility": "public"
+  },
+  "missing": [],
+  "outputs": {
+   "README.md": {
+    "sha256": "2df01724293e5d209f2549d0927eb84b99622f8c3f25d833f2c6a29ce4aee490"
+   },
+   "assets/workflow.webp": {
+    "sha256": "6b18cdef550b22848327b83fdfecad26c24ac3261a78e4d8033074d7a2852078"
+   },
+   "costs.png": {
+    "sha256": "9ef4360bba98725c8ffbedc8c0f2df2829aea9b28d10d93f53178e1f59651076"
+   },
+   "docs/images/badges/passing.svg": {
+    "sha256": "f13ff12c6fb4bb444064637cde0350bacd2a01c2dc3504dc83e16c9f076fb5bc"
+   },
+   "docs/images/badges/type.svg": {
+    "sha256": "b6b307eefa02db24d55774a7529bda82d12111262f18b789a7623eb0581a76e7"
+   },
+   "docs/images/banner.png": {
+    "sha256": "c2b4262f5550021fc55fedcf23792d3c3008a7241406b9a71984550767c730d3"
+   },
+   "docs/images/card.svg": {
+    "sha256": "03dff6f5c61641bb90383d0d31c5ea4d827e9b54e89a2bfef504bf0ef63f0b22"
+   }
+  },
+  "pending_jobs": false,
+  "scope": "recorded-outputs",
+  "version": 1
+ },
+ "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+ "inputs": {
+  "description": "Read costs and test scores for 168 AI coding workflows across 11 Anthropic, OpenAI and Google models.",
+  "icon_sha256": "4c4dfffb6dc71ff72c5cf9a461687eef7402d57be27fe8c8cc88b4b9302756d4",
+  "language": null,
+  "license": null,
+  "override_sha256": "0a7daac50c2ec3ba6ad72a57eb7b011852b73d8e28e8f8777322af25d9759c9c",
+  "owner": "CompleteTech-AI-Benchmarks",
+  "repo": "task-decomposition-by-model",
+  "topics": [
+   "benchmarks",
+   "completetech",
+   "workspace"
+  ],
+  "type": "workspace",
+  "visibility": "public"
+ },
  "outputs": {
   "banner.png": {
-   "bytes": 171713,
+   "bytes": 149275,
    "chips": [
     {
      "box": [
       520,
-      248.1,
+      237.2,
       158.1,
       38
      ],
      "kind": "key",
-     "source": "cli",
+     "source": "override",
      "text": "168 workflows"
     },
     {
      "box": [
       690.1,
-      248.1,
+      237.2,
       117.8,
       38
      ],
      "kind": "attr",
-     "source": "cli",
+     "source": "override",
      "text": "11 models"
     },
     {
      "box": [
       819.8,
-      248.1,
-      188.6,
+      237.2,
+      117.5,
       38
      ],
      "kind": "attr",
-     "source": "cli",
-     "text": "24 held-out tests"
+     "source": "override",
+     "text": "CSV data"
     }
    ],
-   "fingerprint": "82a8568cf14409378182f11089bf002189a18d46a3c5cecddca3e523bacac652",
+   "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
    "icon_source": "repo",
    "px": [
     2560,
@@ -45,12 +109,38 @@
    ],
    "repository_id": 1513452523,
    "scale": 2,
-   "sha256": "ce83903446b9b841dec0db333d85a0c05dcfd1f31b78c238d78689857e9d2ad3",
-   "staged_description": {
-    "live_description_sha256": "a9ba49db875d5b0b55258253d9d38dd069ecff29b8ff137a546ed9bdccdea7c3",
-    "sha256": "680fe7826ec947cbf86d951070793d2a4554f431de81a3cc3f39e3e8842fcfc9",
-    "text": "Compare the cost and test scores of 168 AI coding workflows across 11 Anthropic, OpenAI and Google models on one programming task."
-   }
+   "sha256": "c2b4262f5550021fc55fedcf23792d3c3008a7241406b9a71984550767c730d3"
+  },
+  "card.svg": {
+   "bytes": 27845,
+   "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+   "repository_id": 1513452523,
+   "sha256": "03dff6f5c61641bb90383d0d31c5ea4d827e9b54e89a2bfef504bf0ef63f0b22"
+  }
+ },
+ "provenance": {
+  "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+  "first_run_at": "2026-12-28T23:20:39Z",
+  "last_changed_at": "2026-12-28T23:20:39Z",
+  "last_run_at": "2026-12-28T23:20:39Z",
+  "publisher": "CompleteTech LLC",
+  "run_count": 1,
+  "skill": "github-showcase-skill",
+  "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
+  "skill_version": "1.0.0",
+  "standard": "ct-std-v1",
+  "surfaces": [
+   "README.md",
+   "assets/workflow.webp",
+   "costs.png",
+   "docs/images/badges/passing.svg",
+   "docs/images/badges/type.svg",
+   "docs/images/banner.png",
+   "docs/images/card.svg"
+  ],
+  "target": {
+   "id": "CompleteTech-AI-Benchmarks/task-decomposition-by-model",
+   "kind": "repo"
   }
  },
  "schema": 1,
