@@ -71,6 +71,12 @@ Prices come from [Anthropic](https://platform.claude.com/docs/en/about-claude/pr
 
 Results from December 27, 2026.
 
+## License
+
+Text, figures and data are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see [`LICENSE`](LICENSE).
+Copyright (c) 2026 CompleteTech LLC. CompleteTech names and logos are reserved. Third-party
+model names belong to their owners.
+
 <!-- showcase:credit:start -->
 <!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
 <p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
