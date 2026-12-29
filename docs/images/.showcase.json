@@ -1,12 +1,12 @@
 {
- "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+ "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
  "evidence": {
-  "config_sha256": "9372e1d3d308adcf6d38edd4a30699f9ff8e768ce924a3eee25d11e67a0385b2",
+  "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
    "description": "Read costs and test scores for 168 AI coding workflows across 11 Anthropic, OpenAI and Google models.",
    "icon_sha256": "4c4dfffb6dc71ff72c5cf9a461687eef7402d57be27fe8c8cc88b4b9302756d4",
    "language": null,
-   "license": null,
+   "license": "CC-BY-4.0",
    "override_sha256": "0a7daac50c2ec3ba6ad72a57eb7b011852b73d8e28e8f8777322af25d9759c9c",
    "owner": "CompleteTech-AI-Benchmarks",
    "repo": "task-decomposition-by-model",
@@ -21,7 +21,7 @@
   "missing": [],
   "outputs": {
    "README.md": {
-    "sha256": "2df01724293e5d209f2549d0927eb84b99622f8c3f25d833f2c6a29ce4aee490"
+    "sha256": "1554a5b234eaff49a83dddd860f7a7019d1675259678c9e32332176a4b6a4be7"
    },
    "assets/workflow.webp": {
     "sha256": "6b18cdef550b22848327b83fdfecad26c24ac3261a78e4d8033074d7a2852078"
@@ -46,12 +46,12 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+ "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
  "inputs": {
   "description": "Read costs and test scores for 168 AI coding workflows across 11 Anthropic, OpenAI and Google models.",
   "icon_sha256": "4c4dfffb6dc71ff72c5cf9a461687eef7402d57be27fe8c8cc88b4b9302756d4",
   "language": null,
-  "license": null,
+  "license": "CC-BY-4.0",
   "override_sha256": "0a7daac50c2ec3ba6ad72a57eb7b011852b73d8e28e8f8777322af25d9759c9c",
   "owner": "CompleteTech-AI-Benchmarks",
   "repo": "task-decomposition-by-model",
@@ -101,7 +101,7 @@
      "text": "CSV data"
     }
    ],
-   "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+   "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
    "icon_source": "repo",
    "px": [
     2560,
@@ -113,18 +113,18 @@
   },
   "card.svg": {
    "bytes": 27845,
-   "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+   "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
    "repository_id": 1513452523,
    "sha256": "03dff6f5c61641bb90383d0d31c5ea4d827e9b54e89a2bfef504bf0ef63f0b22"
   }
  },
  "provenance": {
-  "fingerprint": "1c7b05e96673c967df577756fe873d44b5377f4188acfc7175955dc33af73c35",
+  "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
   "first_run_at": "2026-12-28T23:20:39Z",
-  "last_changed_at": "2026-12-28T23:20:39Z",
-  "last_run_at": "2026-12-28T23:20:39Z",
+  "last_changed_at": "2026-12-29T00:09:24Z",
+  "last_run_at": "2026-12-29T00:09:24Z",
   "publisher": "CompleteTech LLC",
-  "run_count": 1,
+  "run_count": 2,
   "skill": "github-showcase-skill",
   "skill_url": "https://github.com/CompleteTech-Skills/github-showcase-skill",
   "skill_version": "1.0.0",
