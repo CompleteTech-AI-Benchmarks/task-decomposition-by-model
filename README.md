@@ -26,21 +26,25 @@
 
 ## About
 
-An expensive model can write a whole program, or it can write only the plan and leave the building to a cheaper one. This benchmark measures what that split does to cost and correctness. In every workflow a flagship model breaks the task down, a model implements the plan, and up to three others review the result.
-
-## Findings
-
-**The lowest passing cost was an estimated $0.11.** Opus planned, Haiku built and Luna reviewed. That is 67% to 84% less than having a flagship plan and build alone.
+An expensive model can write a whole program, or it can write only the plan and leave the building to a cheaper one. This benchmark measures what that split does to cost and correctness. It compares 168 AI coding workflows on one work-order reconciliation task. In each workflow a flagship model plans the task, one of 11 models implements the plan, and up to three models review the result. In 26 of the 168 workflows, the same flagship plans and implements.
 
 ![Each flagship working alone compared with the lowest passing workflow in its trial and overall. The overall best, Opus to Haiku to Luna at $0.10975914, costs 67.11% less than cached Opus, 69.86% less than uncached Opus, 71.35% less than Astra and 84.50% less than Carbon.](costs.png)
 
+The lowest cost workflow to pass all 24 held-out tests was Opus planning, Haiku implementing and Luna reviewing, at an estimated $0.10975914 (about $0.11). That is 67.11% to 84.50% less than a flagship working alone.
+
 - **Cheap builders held up.** 167 of 168 workflows passed all 24 held-out tests.
-- **The plan was the main cost.** In the best workflow, planning took $0.097 of the $0.110.
-- **Reviews rarely changed the score.** Across the mixed workflows, 64 of 106 reviews edited the code. One raised the score, none lowered it, and the other 105 received code that already passed every test.
+- **The plan was the main cost.** In the best workflow, planning took $0.097 of the $0.110 total.
+- **Reviews rarely changed the score.** Across the mixed workflows, 64 of 106 reviews edited the code, and 42 left it unchanged. One raised the score, none lowered it, and the other 105 received code that already passed every held-out test.
 
 [See every cost, token count and cache comparison](costs.md)
 
-## Method
+## Quick Start
+
+Start with the [cost comparison](costs.md). Then read the [cross-provider workflows](mixed.md) or the [single-provider workflows](single-provider.md). The [workflow table](workflows.csv) has one row for each of the 168 workflows.
+
+## Usage
+
+### Method
 
 ![A blank work order branches into three cards, which feed a stack of building blocks. The blocks connect to a magnifier over a check mark.](assets/workflow.webp)
 
@@ -51,25 +55,29 @@ An expensive model can write a whole program, or it can write only the plan and 
 
 All models ran at medium effort in Claude Code 2.1.358, Codex CLI 0.179.0 and Antigravity CLI 1.6.4. Of the 168 workflows, 128 mix providers and 40 stay with one.
 
-## Data and Sources
+### Data and sources
+
+Each row of `workflows.csv` is one workflow. It gives the model, cost and output tokens for the plan, the implementation and up to three reviews. `total_usd` is the total cost. `passed` is the number of held-out tests the workflow passed (24 in 167 rows, 23 in one), and `tests` is the number of held-out tests (24 in every row). The last five columns are phase IDs, which match the `phase_id` column in `phases.csv`.
 
 | File | Contents |
 | --- | --- |
 | [workflows.csv](workflows.csv) | 168 workflows with models, scores and costs for each phase |
 | [phases.csv](phases.csv) | 176 scored model calls with tokens, caching, costs and times |
 | [google-turns.csv](google-turns.csv) | 83 CLI turns behind the 60 Google calls |
-| [unscored.csv](unscored.csv) | Three setup and retry steps left out of the results |
+| [unscored.csv](unscored.csv) | Three preliminary or discarded steps left out of the results |
 
 Prices come from [Anthropic](https://platform.claude.com/docs/en/about-claude/pricing), [OpenAI](https://developers.openai.com/api/docs/pricing) and [Google](https://aistudio.google.com/docs/pricing).
 
-## Limits
+## Notes
+
+Results are from December 27, 2026.
+
+### Limits
 
 - One programming task, with one run per condition.
 - Costs are estimates from recorded usage. Invoices and subscription quotas can differ.
 - Plans, client overhead and caching differed between runs.
 - Most drafts already had a perfect score, so reviews had little room to raise it.
-
-Results from December 27, 2026.
 
 ## License
 
