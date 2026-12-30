@@ -1,5 +1,5 @@
 {
- "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
+ "config_sha256": "49c38d02734507c6293afc1c3f4fec704969d03c9bd1df4b1661dd924e1b857a",
  "evidence": {
   "config_sha256": "dca57c4873dc21649581bb5ce9ac039a6aae328365865c731fff56845c23cd94",
   "inputs": {
@@ -46,7 +46,7 @@
   "scope": "recorded-outputs",
   "version": 1
  },
- "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
+ "fingerprint": "bb36e212d3da0a3da6cad54c26ef708add1937c59d3ec7b3f942f16801bd0ce4",
  "inputs": {
   "description": "Read costs and test scores for 168 AI coding workflows across 11 Anthropic, OpenAI and Google models.",
   "icon_sha256": "4c4dfffb6dc71ff72c5cf9a461687eef7402d57be27fe8c8cc88b4b9302756d4",
@@ -101,7 +101,7 @@
      "text": "CSV data"
     }
    ],
-   "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
+   "fingerprint": "bb36e212d3da0a3da6cad54c26ef708add1937c59d3ec7b3f942f16801bd0ce4",
    "icon_source": "repo",
    "px": [
     2560,
@@ -113,7 +113,7 @@
   },
   "card.svg": {
    "bytes": 27845,
-   "fingerprint": "2912d48a5cdff01a4afa1a24ad2e19b0e289d88bf58084b5821d59ba8eb28afa",
+   "fingerprint": "bb36e212d3da0a3da6cad54c26ef708add1937c59d3ec7b3f942f16801bd0ce4",
    "repository_id": 1513452523,
    "sha256": "03dff6f5c61641bb90383d0d31c5ea4d827e9b54e89a2bfef504bf0ef63f0b22"
   }
